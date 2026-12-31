@@ -12,7 +12,7 @@ This project demonstrates how to manage customer information using Zoho Invoice.
 
 ## Tools Used
 - Zoho Invoice
-- GitHub
+  
 
 ## Project Activities
 1. Set up a business profile.

@@ -2,125 +2,134 @@
 
 ## 1. Project Overview
 
-This project demonstrates how a small service or trading business can use **Zoho Invoice** to create, organise and maintain customer records that support its day-to-day sales and invoicing activities.
+This project demonstrates how **Krischika and Ken** can use Zoho Invoice to create, organise and maintain customer records for its business activities.
 
-The practice business used for this project is **Chuks Business Solutions**. Sample customer information is used for demonstration; no real customers' private information should be published in this repository.
+Customer information is an important part of the sales and invoicing process. Accurate records make it easier to prepare quotations, issue invoices, communicate with customers and keep business transactions organised.
 
-## 2. Why I Am Using Zoho Invoice
+This is a practical portfolio project using sample customer information. Any customer details shown publicly are fictional demonstration data.
 
-Customer information is the starting point for preparing quotations, issuing invoices and tracking payments. When customer details are kept in scattered notes or entered differently each time, a business can experience duplicate records, incorrect contact details, delays when preparing invoices and difficulty identifying the right customer.
+## 2. Project Objectives
 
-I am using Zoho Invoice to:
+The main objective of this project is to demonstrate how Zoho Invoice can be used to manage customer information accurately and efficiently for Krischika and Ken.
 
-- Keep customer names and contact information in one organised place.
-- Create a consistent customer record that can be reused when preparing quotes and invoices.
-- Reduce repeated manual entry and the risk of typing errors.
-- Make it easier to identify customers and review their related transactions.
-- Support a more organised quotation, invoicing and payment-tracking process.
-- Practise a practical customer administration workflow that can be applied to a small business.
+The specific objectives are to:
 
-**Project objective:** To set up and maintain an organised customer database in Zoho Invoice, using accurate and consistently recorded customer details, so that customer information can be reused reliably throughout the sales and invoicing process.
+- Create and maintain a centralised record of customers.
+- Capture essential customer information, including names, contact details and addresses.
+- Organise customer records so that information can be retrieved easily.
+- Reduce duplicate customer entries through record searches and checks.
+- Improve the accuracy and consistency of customer information.
+- Reuse saved customer details when preparing quotations and invoices.
+- Support an organised sales and invoicing process.
 
-## 3. Scope of the Customer Records
+## 3. Why Krischika and Ken Uses Zoho Invoice
 
-For each sample customer, capture the information available and relevant to the business:
+Managing customer information manually or across different documents can lead to scattered records, repeated data entry, incorrect contact details and difficulty locating customer information when preparing business documents.
 
-| Field | Purpose |
+Krischika and Ken uses Zoho Invoice to provide a more organised way to manage customer records and connect them with the business's quotation and invoicing activities.
+
+| Business need | How Zoho Invoice supports it |
 |---|---|
-| Customer/Business Name | Identifies the customer on records and invoices. |
-| Customer Type | Distinguishes an individual from a business, where applicable. |
-| Email Address | Provides a contact channel and supports sending quotes or invoices. |
-| Phone Number | Provides a direct contact channel. |
-| Billing Address | Records where billing documents should be addressed. |
-| Shipping Address | Records the delivery destination, where applicable. |
-| Contact Person | Identifies the person to contact when the customer is a business. |
-| Notes | Stores relevant, non-sensitive administrative information. |
+| Organised customer information | Stores customer records in one place. |
+| Easy access to customer details | Allows saved records to be searched and retrieved. |
+| Reduced repeated data entry | Saved customer details can be selected when preparing quotes and invoices. |
+| Better record accuracy | Provides structured fields for customer information. |
+| Quotation preparation | Connects customer records to quotations. |
+| Invoice preparation | Connects customer records to invoices. |
+| Payment administration | Supports the business's invoicing and payment-recording workflow. |
 
-Only collect details needed for the business process. Use fictional sample details in screenshots and public documentation.
+**Expected benefit:** A more organised customer database, less repetitive administrative work and a more consistent process for preparing business documents.
 
-## 4. Data Quality: Required Details and Validation
+## 4. Customer Information to Be Recorded
 
-Good customer management depends on complete, accurate and consistent records.
+The following information is relevant when creating customer records. The fields used may depend on the customer's type and the information required by the business.
 
-### Required information
+| Information | Purpose |
+|---|---|
+| Customer or business name | Identifies the customer. |
+| Customer type | Distinguishes an individual customer from a business customer, where applicable. |
+| Email address | Provides a channel for customer communication and sending documents. |
+| Phone number | Provides a direct contact channel. |
+| Billing address | Records the address used for billing documents. |
+| Shipping address | Records the delivery address, where applicable. |
+| Contact person | Identifies the relevant representative for a business customer. |
+| Notes | Stores relevant administrative information. |
 
-Before saving a customer, check that the customer name is entered and that the key contact details needed for the business relationship are available. Where an email address or phone number is needed for communication, check it before saving the record.
+Only collect information that is relevant to the business purpose. Use fictional details in public screenshots and examples.
 
-The exact mandatory fields can depend on the Zoho Invoice form and account configuration. Do not describe an optional field as mandatory unless it is marked as required in the actual form.
+## 5. Data Quality and Validation
 
-### Validation checks
+Accurate customer records are important because incorrect information can affect communication, quotations and invoices.
 
-Use these checks when entering and reviewing customer information:
+The following checks are applied when creating or reviewing customer records:
 
-- **Customer name:** Do not leave the name blank. Use a consistent name format and check for an existing record before creating another.
-- **Email address:** Check that it follows a valid email format and has no accidental spaces or spelling errors.
-- **Phone number:** Use one consistent format, including the country code where appropriate. Check that the number contains the expected digits.
-- **Addresses:** Keep billing and shipping addresses in their correct fields; do not mix them.
-- **Duplicates:** Search by customer name, email address or phone number before adding a new record.
-- **Consistency:** Use consistent capitalisation and spacing for names and addresses.
+- **Customer name:** Check that the name is entered correctly and is not left blank.
+- **Email address:** Check the spelling, ensure there are no accidental spaces and confirm that the address follows a valid email format.
+- **Phone number:** Use a consistent format, including the country code where appropriate.
+- **Billing and shipping addresses:** Enter information in the correct address fields.
+- **Duplicate records:** Search for an existing customer by name, email address or phone number before creating a new record.
+- **Consistency:** Use consistent capitalisation, spelling and spacing.
+
+### Required fields
+
+The customer name should always be provided. Other information should be completed when it is needed for the business relationship or document being prepared.
+
+The exact mandatory fields depend on the Zoho Invoice form and account configuration. This project will only describe a field as mandatory if it is actually marked as required in the application.
 
 ### Question types and branching logic
 
-Zoho Invoice is an invoicing and customer-management application, not a survey form builder. Its customer form uses data-entry fields rather than survey question types, and survey-style branching or skip logic is not part of this workflow. I therefore demonstrate data quality through appropriate field selection, required information, format checks and duplicate checks instead of claiming to have configured branching logic.
+Zoho Invoice is a customer-management and invoicing application, not a survey form builder. Its customer-entry workflow uses structured data-entry fields rather than survey questions with branching or skip logic.
 
-If a separate customer-registration questionnaire is introduced in a future project, branching logic can be used there—for example, showing a business contact-person section only when the respondent selects **Business** as the customer type.
+For that reason, this project demonstrates data quality through field selection, required information, format checks, consistency and duplicate prevention. It does not claim to implement survey-style branching logic in Zoho Invoice.
 
-## 5. Step-by-Step Workflow
+If Krischika and Ken later uses a separate customer-registration form, branching could be added there. For example, selecting **Business** as the customer type could direct the respondent to questions about the business name and contact person.
 
-1. **Set up the business profile**  
-   Use the practice business, Chuks Business Solutions, and enter the appropriate business information in Zoho Invoice.
+## 6. Project Workflow
 
-2. **Open the Customers section**  
-   Navigate to the customer area in Zoho Invoice and review the existing customer list before adding records.
+1. **Set up the business profile:** Use Krischika and Ken as the business name in Zoho Invoice and review the business profile details.
+2. **Open Customers:** Navigate to the Customers section.
+3. **Review existing records:** Search the customer list before adding a new record to reduce duplicates.
+4. **Add customer information:** Enter the customer's name and relevant contact and address details.
+5. **Check data quality:** Review spelling, email format, phone-number format and address placement.
+6. **Save the customer:** Save the record and confirm that it appears correctly in the customer list.
+7. **Reuse customer records:** Select saved customers when preparing quotations and invoices.
+8. **Capture evidence:** Take screenshots of the customer list and example customer records, using fictional information.
 
-3. **Check for existing customers**  
-   Search by name or contact detail to reduce the chance of creating duplicate records.
+## 7. Evidence and Screenshots
 
-4. **Add a customer**  
-   Enter the customer's name and relevant contact, billing and shipping details.
+The following screenshots should be added to this project folder as the work is completed:
 
-5. **Review the information**  
-   Check spelling, email format, phone-number format, address placement and consistency.
+| Suggested file name | What it should show |
+|---|---|
+| `customer-list.png` | The customer list in Zoho Invoice. |
+| `customer-record.png` | An example customer profile with fictional details. |
+| `customer-entry.png` | The customer-entry fields used to create a record. |
+| `customer-data-checks.png` | Evidence of the checks performed on customer information, where available. |
 
-6. **Save and verify**  
-   Save the record, return to the customer list and confirm that the customer appears correctly.
+Screenshots should be clear and relevant. Hide real customer email addresses, phone numbers, home addresses and other confidential information before publishing them.
 
-7. **Reuse the customer record**  
-   Select the saved customer when creating a quote or invoice instead of re-entering the same details.
+## 8. Skills Demonstrated
 
-8. **Document the process**  
-   Capture screenshots of the customer list and an example customer record, using fictional details and hiding any private information.
-
-## 6. Evidence to Include
-
-Add screenshots to this folder as the work is completed. Suggested evidence:
-
-- customer-list.png — the customer list showing the sample records.
-- customer-record.png — an example customer profile with fictional details.
-- customer-entry-checks.png — the customer-entry screen showing the fields reviewed before saving.
-
-Use screenshots that demonstrate the workflow clearly. Do not include real customer email addresses, phone numbers, home addresses or other confidential information.
-
-## 7. Skills Demonstrated
-
-- Customer data entry and record maintenance.
+- Customer data entry and record management.
 - Customer database organisation.
 - Data accuracy and consistency checks.
-- Duplicate prevention.
 - Contact-information review and validation.
+- Duplicate-record prevention.
+- Customer information retrieval.
 - Use of customer records in quotation and invoice workflows.
 - Business administration and documentation.
 
-## 8. Project Status
+## 9. Tools Used
+
+- **Zoho Invoice** — for customer records, quotations, invoices and payment-related administration.
+- **GitHub** — for documenting and presenting the project.
+
+## 10. Project Status
 
 **Status: In progress**
 
-This section should be marked complete when the sample customer records have been added and checked in Zoho Invoice, and the supporting screenshots have been saved in this folder.
-
-## 9. Tool Used
-
-- [Zoho Invoice](https://www.zoho.com/invoice/) — customer records, quotations, invoicing and payment-related workflows.
+This project will be marked complete when the sample customer records have been created and reviewed in Zoho Invoice, the supporting screenshots have been added, and the workflow has been documented.
 
 ---
 
-*This is a practice portfolio project. All sample customer details should be fictional and used only to demonstrate the workflow.*
+*This is a practice portfolio project for Krischika and Ken. All customer information used in public examples should be fictional.*

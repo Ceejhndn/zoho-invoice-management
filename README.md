@@ -53,7 +53,7 @@ Zoho Invoice is a data-entry and invoicing tool, not a survey builder, so this p
 
 The customer list holds seven sample records (Customer A to Customer G). Email addresses and phone numbers are hidden for privacy.
 
-![Customer list in Zoho Invoice](customers.jpg)
+![Customer list in Zoho Invoice](preview%20customer%20list.jpg)
 
 ## From Customer Records to Payment
 
@@ -61,19 +61,19 @@ The customer list holds seven sample records (Customer A to Customer G). Email a
 
 I set up 11 items, including TVs, appliances and cars, with descriptions and prices.
 
-![Item list in Zoho Invoice](items.jpg)
+![Item list in Zoho Invoice](preview%20zoho%20items.jpg)
 
 ### Quotes
 
 Quote QT-000002 for Customer E (NGN4,590,000) shows the status "Invoiced".
 
-![Quote list in Zoho Invoice](quotes.jpg)
+![Quote list in Zoho Invoice](preview%20zoho%20quotes.jpg)
 
 ### Invoices and payments
 
 Three invoices, for Customers A, C and E, are marked as paid with no balance due.
 
-![Invoice list in Zoho Invoice](invoices.jpg)
+![Invoice list in Zoho Invoice](preview%20invoicde.jpg)
 
 ## Skills Demonstrated
 

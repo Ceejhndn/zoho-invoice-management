@@ -95,18 +95,29 @@ If Krischika and Ken later uses a separate customer-registration form, branching
 7. **Reuse customer records:** Select saved customers when preparing quotations and invoices.
 8. **Capture evidence:** Take screenshots of the customer list and example customer records, using fictional information.
 
-## 7. Evidence and Screenshots
+## 7. Project Screenshots
 
-The following screenshots should be added to this project folder as the work is completed:
+The screenshots below are already uploaded to the repository's main folder. The image paths use `../` because this README is inside the `01-customer-management` folder.
 
-| Suggested file name | What it should show |
-|---|---|
-| `customer-list.png` | The customer list in Zoho Invoice. |
-| `customer-record.png` | An example customer profile with fictional details. |
-| `customer-entry.png` | The customer-entry fields used to create a record. |
-| `customer-data-checks.png` | Evidence of the checks performed on customer information, where available. |
+### Customer list
 
-Screenshots should be clear and relevant. Hide real customer email addresses, phone numbers, home addresses and other confidential information before publishing them.
+![Zoho Invoice customer list](../preview%20customer%20list.jpg)
+
+### Items recorded in Zoho Invoice
+
+![Zoho Invoice items](../preview%20zoho%20items.jpg)
+
+### Quotations
+
+![Zoho Invoice quotes](../preview%20zoho%20quotes.jpg)
+
+### Invoice
+
+![Zoho Invoice invoice](../preview%20invoicde.jpg)
+
+These images show the customer list and related parts of the business invoicing workflow. Add further screenshots of an individual customer record or the customer-entry form here when those images are available.
+
+**Privacy reminder:** Before publishing screenshots, hide real customer email addresses, phone numbers, home addresses and other confidential information. Use fictional demonstration details wherever possible.
 
 ## 8. Skills Demonstrated
 
@@ -128,7 +139,7 @@ Screenshots should be clear and relevant. Hide real customer email addresses, ph
 
 **Status: In progress**
 
-This project will be marked complete when the sample customer records have been created and reviewed in Zoho Invoice, the supporting screenshots have been added, and the workflow has been documented.
+This project will be marked complete when the sample customer records have been created and reviewed in Zoho Invoice, the supporting screenshots have been checked for privacy, and the workflow has been documented.
 
 ---
 
